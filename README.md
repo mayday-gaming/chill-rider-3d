@@ -1,37 +1,51 @@
-# 🚲 Chill Rider
+<div align="center">
 
-**Chill Rider** is a lo-fi inspired, 3D bicycle journey designed for relaxation. Pedal through an infinite sunset, enjoy the pastel-colored low-poly world, and find your flow.
+<img src="docs/cover.jpg" alt="A low-poly road at sunset in pastel colours" width="860">
 
-![Sunset Vibe](https://images.unsplash.com/photo-1476673160081-cf065607f449?auto=format&fit=crop&q=80&w=1000)
+# Chill Rider 3D
 
-## ✨ Features
-- **Sunset Aesthetic:** A procedural "Golden Hour" world with peach-colored fog and warm lighting.
-- **Dynamic Physics:** Smooth bicycle movement with realistic leaning and weight distribution.
-- **Infinite Road:** A stylized path that generates as you pedal.
-- **Lofi Radio:** Built-in radio to set the perfect mood for your ride.
+**The first 3D prototype of Chill Rider: a relaxing ride into an endless sunset.**
 
-## 🎮 Controls
-- **W / S**: Pedal Forward / Backward
-- **A / D**: Steer & Lean
-- **SPACE**: Brake
-- **MOUSE**: Interact with HUD
+![Not online yet: run it locally](https://img.shields.io/badge/not_online_yet-run_it_locally-f08a7e?style=for-the-badge)
 
-## 🛠️ Tech Stack
-- **Engine:** [Three.js](https://threejs.org/)
-- **Bundler:** [Vite](https://vitejs.dev/)
-- **Styling:** Vanilla CSS (Glassmorphism & Modern Typography)
+![version: 0.1.0](https://img.shields.io/badge/version-0.1.0-3f8f88) ![status: prototype](https://img.shields.io/badge/status-prototype-555) ![platform: desktop](https://img.shields.io/badge/platform-desktop-555)
 
-## 🚀 Getting Started
+</div>
+
+Drive through an endless golden hour in a pastel, low-poly world, with a lo-fi radio for company.
+
+This is the first experiment that became [Chill Rider](https://github.com/mayday-gaming/chill-rider), now a 2D bike courier game. It started with a bicycle and ended with a little car.
+
+## Features
+
+- A procedural golden-hour world with peach-coloured fog and warm light
+- On-rails movement along a curvy road, with realistic steering and a low chase camera
+- A procedural lo-fi synthesiser
+
+## Controls
+
+`W` / `S` forward and back · `A` / `D` steer · `Space` brake
+
+## Run it locally
+
 ```bash
-# Clone the repository
-git clone [YOUR_REPO_URL]
-
-# Install dependencies
 npm install
-
-# Run development server
 npm run dev
 ```
 
+## Built with
+
+- [three.js](https://threejs.org) and [Vite](https://vitejs.dev)
+
+## Changelog and authors
+
+- What changed in each version: [CHANGELOG.md](CHANGELOG.md)
+- Who made what, and the work by others it uses: [AUTHORS.md](AUTHORS.md)
+
 ---
-*Created with love by Mayday*
+
+<div align="center">
+
+<sub>Part of <a href="https://mayday-gaming.github.io/"><b>Mayday Gaming</b></a>, hand-made games that run in the browser · made by <a href="https://github.com/its-me-mayday">Luca Maggio</a></sub>
+
+</div>
